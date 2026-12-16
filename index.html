@@ -1,0 +1,28 @@
+<!doctype html>
+<html lang="ja">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#f7f5f0">
+  <title>IRO — 今日の色を見つけよう</title>
+  <link rel="stylesheet" href="style.css">
+  <script src="script.js" defer></script>
+</head>
+<body>
+  <header class="header"><a class="logo" href="./">iro<span>●</span></a><span class="tag">A LITTLE COLOR EXPERIMENT</span><a class="github" href="https://github.com/h-baba-commits/github-test">GitHub ↗</a></header>
+  <main>
+    <section class="intro">
+      <p class="eyebrow">PALETTE PLAYGROUND / 001</p>
+      <h1>気分を変える、<br>色に出会おう<span>。</span></h1>
+      <p class="description">いつものアイデアに、新しい彩りを。<br>ボタンひとつで、今日のカラーパレットを見つけよう。</p>
+    </section>
+    <section class="palette-section" aria-label="カラーパレット">
+      <div class="palette-heading"><h2 id="palette-name">01 — 静かな午後</h2><span>色をクリックしてコピー ↙</span></div>
+      <div class="palette" id="palette"></div>
+      <div class="controls"><p>偶然の組み合わせから、<br class="mobile-break">次のひらめきが生まれる。</p><button class="shuffle" id="shuffle" type="button"><span aria-hidden="true">↻</span> 次のパレット</button></div>
+    </section>
+    <p class="notice" id="notice" role="status" aria-live="polite"></p>
+  </main>
+  <footer><span>MADE FOR THE JOY OF MAKING.</span><span>小さな実験、大きなきっかけ。</span></footer>
+</body>
+</html>
